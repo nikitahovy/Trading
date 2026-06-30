@@ -1,0 +1,69 @@
+
+__pycache__/
+!.env.example
+!.env.sample
+!.env.template
+!config.example.json
+.build/
+.DS_Store
+.env
+.env.*
+.idea/
+.mypy_cache/
+.next/
+.pytest_cache/
+.ruff_cache/
+.swiftpm/
+.venv/
+.vscode/
+*.avi
+*.bin
+*.ckpt
+*.class
+*.crt
+*.gguf
+*.h5
+*.key
+*.log
+*.mov
+*.mp4
+*.o
+*.obj
+*.onnx
+*.p12
+*.pem
+*.pfx
+*.pkl
+*.pt
+*.pth
+*.pyc
+*.pyo
+*.safetensors
+*.swp
+*.tar
+*.tar.gz
+*.tgz
+*.weights
+*.zip
+# --- Build output ---
+# --- Dependencies ---
+# --- Logs / misc ---
+# --- Media / archives ---
+# --- Models / large binaries ---
+# --- Secrets / env (NEVER commit) ---
+build/
+config.json
+credentials.json
+DerivedData/
+dist/
+env/
+ENV/
+logs/
+node_modules/
+out/
+Pods/
+secrets.json
+service_account*.json
+target/
+vendor/
+venv/

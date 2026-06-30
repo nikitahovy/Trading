@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+yfinance>=0.2.40
+hmmlearn>=0.3.0
+matplotlib>=3.8
+pyarrow>=15.0
+scikit-learn>=1.3
